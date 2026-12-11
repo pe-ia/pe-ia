@@ -28,21 +28,19 @@ I also have experience pitching startups, as well as applying technology to sust
 
 ### 📝 Course Notes
 
-#### 5th Semester
+#### DTU
+
+- [Program Analysis](https://pe-ia.github.io/pa/)
+- [Quantitative Methods to Assess Sustainability](https://pe-ia.github.io/qm/)
+- [Networked Embedded Systems](https://pe-ia.github.io/nes/)
+
+#### ITU
 
 - [Data Science in Production: MLOps and Software Engineering](https://quizlet.com/dk/1128747288/data-science-in-production-mlops-and-software-engineering-autumn-2025-flashcards/)
-
-#### 4th Semester
-
 - [Data Visualisation and Data-driven Decision Making](https://quizlet.com/dk/1052343585/data-visualisation-and-data-driven-decision-making-flash-cards/)
 - [Natural Language Processing and Deep Learning](https://quizlet.com/dk/1056388951/nlp-key-terms-flash-cards/)
-
-#### 3rd Semester
-
 - [Machine Learning](https://github.com/pe-ia/machine-learning-topics)
 - [Network Analysis](https://quizlet.com/dk/992592950/network-analysis-overview-flash-cards/)
-
-#### 2nd Semester
 - [Algorithms & Data Structures](https://github.com/pe-ia/Algorithms-Data-Structures-Exam-Notes)
 - [Applied Statistics](https://github.com/pe-ia/Applied-Statistics-2024-Exam-Notes)
 
